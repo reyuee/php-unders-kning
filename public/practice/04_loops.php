@@ -29,5 +29,5 @@ echo "</ul>";
 
 ;
 foreach ($students as $s) {
-    echo "{$s [ 'name' ]} {$s ['betyg'] }";
+    echo "{$s [ 'name' ]} {$s ['betyg '] }";
 }
