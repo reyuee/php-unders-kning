@@ -2,7 +2,7 @@
 
 
 $test = 100;
-echo "Först är variabeln: " . $test . "<br>";
+echo "först är variabeln: " . $test . "<br>";
 var_dump($test); 
 
 echo "<br><br>";
@@ -31,6 +31,14 @@ echo "<br>";
 
 echo "1 === true: ";
 var_dump(1 === true); 
+echo "<br><br>";
+
+echo "5 == '5': ";
+var_dump(5 == "5");
+echo "<br>";
+
+echo "5 === '5': ";
+var_dump(5 === "5");
 echo "<br><br>";
 
 echo "0 == false: ";
